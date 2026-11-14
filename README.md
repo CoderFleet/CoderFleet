@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Rudransh Pratap Singh</h1>
 <h3 align="center">Sophomore @NITA CSE | Building in Web3</h3>
+<h3 align="center">If you are reading this, please remind me to update this README.md, it's probably outdated 😭</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=coderfleet&color=green" alt="rudransh-pratap" />
@@ -9,7 +10,6 @@
 - 🌱 Currently learning **Ethereum and more advanced concepts of Data Structures**
 - ⚡ Fun fact: I love exploring **Web3 and Cryptography Algorithms** and I'm really into **Competitive Programming**
 - 📫 Reach me at: **tosylfluoride@gmail.com**
-- If you are reading this, please remind me to update this README.md it's probably outdated
 
 ---
 <h3 align="left">📌 Achievements:</h3>
