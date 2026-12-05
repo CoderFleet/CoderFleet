@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rudransh Pratap Singh</h1>
-<h3 align="center">Sophomore @NITA CSE | Building in Web3</h3>
+<h3 align="center">Pre-Final Year @NITA CSE | Building in Web3</h3>
 <h3 align="center">If you are reading this, please remind me to update this README.md, it's probably outdated 😭</h3>
 
 <p align="center">
